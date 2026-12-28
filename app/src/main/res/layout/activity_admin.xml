@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".admin">
+
+    <ImageView
+        android:layout_width="356dp"
+        android:layout_height="473dp"
+        android:src="@drawable/applogo" />
+
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="10dp"
+        android:text="Add Products"
+        android:textColor="#fefefe"
+        android:onClick="addProduct"
+        android:textSize="20sp"
+        android:backgroundTint="#013511"
+        />
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Buy Products"
+        android:textColor="#fefefe"
+        android:textSize="20sp"
+        android:backgroundTint="#013511"
+        android:onClick="shopping"
+        android:layout_margin="10dp"/>
+
+
+</LinearLayout>

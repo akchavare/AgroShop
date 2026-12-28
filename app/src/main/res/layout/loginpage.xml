@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="80dp"
+        android:id="@+id/r2">
+
+    <TextView
+        android:id="@+id/t1"
+        android:layout_width="match_parent"
+        android:layout_height="80dp"
+        android:background="#07500A"
+        android:textSize="30dp"
+        android:layout_alignParentTop="true" />
+
+    <TextView
+        android:id="@+id/t2"
+        android:layout_width="113dp"
+        android:layout_height="45dp"
+        android:text="Login "
+        android:textColor="#ffff"
+        android:textSize="30dp"
+        android:textStyle="bold"
+        android:layout_alignParentStart="true"
+        android:layout_marginStart="75dp"
+        android:layout_marginTop="20dp" />
+
+    <ImageView
+        android:id="@+id/i1"
+        android:layout_width="48dp"
+        android:layout_height="45dp"
+        app:srcCompat="@drawable/user"
+        android:layout_alignParentStart="true"
+        android:layout_marginStart="14dp"
+        android:layout_marginTop="19dp" />
+    </RelativeLayout>
+
+    <EditText
+        android:id="@+id/e2"
+        android:layout_width="360dp"
+        android:layout_height="53dp"
+        android:background="@drawable/roundedittext"
+        android:drawableStart="@drawable/name"
+        android:ems="10"
+        android:inputType="text"
+        android:padding="5dp"
+        android:hint="Name"
+        android:textSize="25dp"
+        android:layout_below="@id/r2"
+        android:layout_marginTop="50dp"
+        android:layout_centerHorizontal="true" />
+
+    <EditText
+        android:id="@+id/e1"
+        android:layout_width="358dp"
+        android:layout_height="54dp"
+        android:background="@drawable/roundedittext"
+        android:ems="10"
+        android:hint="Phone"
+        android:inputType="phone"
+        android:drawableStart="@drawable/phone"
+        android:padding="5dp"
+        android:textSize="25dp"
+        android:layout_below="@id/e2"
+        android:layout_marginTop="20dp"
+        android:layout_centerHorizontal="true" />
+
+    <Button
+        android:id="@+id/b1"
+        android:layout_width="345dp"
+        android:layout_height="wrap_content"
+        android:backgroundTint="#07500A"
+        android:onClick="Hello"
+        android:text="Login"
+        android:textSize="25dp"
+        android:layout_below="@id/e1"
+        android:layout_marginTop="20dp"
+        android:layout_centerHorizontal="true" />
+
+    <ImageView
+        android:id="@+id/i2"
+        android:layout_width="411dp"
+        android:layout_height="356dp"
+        app:srcCompat="@drawable/img_1"
+        android:layout_below="@id/b1"
+        android:layout_marginTop="40dp"
+        android:layout_centerHorizontal="true" />
+
+</RelativeLayout>

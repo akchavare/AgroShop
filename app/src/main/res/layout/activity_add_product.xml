@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".add_product">
+
+    <!-- Background Card -->
+    <LinearLayout
+        android:layout_width="350dp"
+        android:layout_height="670dp"
+        android:layout_marginTop="30dp"
+        android:layout_marginStart="30dp"
+        android:background="#d7f3d6"
+        app:cardElevation="20dp"
+        app:cardCornerRadius="16dp" />
+
+    <!-- Image Button -->
+    <ImageButton
+        android:id="@+id/productButton"
+        android:layout_width="200dp"
+        android:layout_height="190dp"
+        android:src="@drawable/addphoto"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="30dp"
+        android:onClick="IMG"
+        android:contentDescription="Add product image"/>
+
+    <!-- Scrollable Content -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/productButton"
+        android:layout_marginTop="20dp">
+
+        <RelativeLayout
+            android:layout_width="350dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="30dp">
+
+            <!-- Category Selection -->
+            <RadioGroup
+                android:id="@+id/radioGroup"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/roundedittext"
+                android:orientation="vertical"
+                android:layout_marginStart="10dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Select Category"
+                    android:textSize="25dp"/>
+
+                <RadioButton
+                    android:id="@+id/radioFertilizer"
+                    android:layout_width="151dp"
+                    android:layout_height="wrap_content"
+                    android:text="Fertilizer"/>
+
+                <RadioButton
+                    android:id="@+id/radioPesticide"
+                    android:layout_width="188dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="150dp"
+                    android:layout_marginTop="-50dp"
+                    android:text="Pesticide"/>
+
+                <RadioButton
+                    android:id="@+id/radioSeeds"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Seeds"/>
+
+                <RadioButton
+                    android:id="@+id/radioMachinery"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Machinery"
+                    android:layout_marginStart="150dp"
+                    android:layout_marginTop="-50dp"/>
+
+                <RadioButton
+                    android:id="@+id/radioSupplies"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Supplies"/>
+
+                <RadioButton
+                    android:id="@+id/radioEquipment"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Equipment"
+                    android:layout_marginStart="150dp"
+                    android:layout_marginTop="-50dp"/>
+            </RadioGroup>
+
+            <!-- Product Name -->
+            <EditText
+                android:id="@+id/productName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:layout_marginEnd="10dp"
+                android:layout_below="@id/radioGroup"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/roundedittext"
+                android:hint="Product Name"
+                android:padding="10dp"
+                android:textSize="22dp"
+                android:ems="10"/>
+
+            <!-- Product Price -->
+            <EditText
+                android:id="@+id/productPrice"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:layout_marginEnd="10dp"
+                android:layout_below="@id/productName"
+                android:layout_marginBottom="16dp"
+                android:inputType="numberDecimal"
+                android:background="@drawable/roundedittext"
+                android:hint="Product Price"
+                android:padding="10dp"
+                android:textSize="22dp"
+                android:ems="10"/>
+
+            <!-- Product Description -->
+            <EditText
+                android:id="@+id/productDescription"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:layout_marginEnd="10dp"
+                android:layout_below="@id/productPrice"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/roundedittext"
+                android:hint="Product Description"
+                android:padding="10dp"
+                android:textSize="22dp"
+                android:maxLines="10"
+                android:ems="10"/>
+
+            <!-- Add Product Button -->
+            <Button
+                android:id="@+id/b1"
+                android:layout_width="280dp"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/productDescription"
+                android:layout_centerHorizontal="true"
+                android:backgroundTint="#07500A"
+                android:padding="10dp"
+                android:text="Add Product"
+                android:textSize="25dp"/>
+
+        </RelativeLayout>
+
+    </ScrollView>
+
+</RelativeLayout>

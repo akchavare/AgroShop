@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="@color/white">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Bill Summary Header -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Bill Summary"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:paddingBottom="16dp"
+            android:textColor="@color/black"/>
+
+        <!-- Cart Items Container -->
+        <LinearLayout
+            android:id="@+id/billItemsContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"/>
+
+        <!-- Divider Line -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#bbbb"
+            android:layout_marginVertical="16dp"/>
+
+        <!-- Total Amount -->
+        <TextView
+            android:id="@+id/totalAmount"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Total:Rs.00"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:gravity="end"
+            android:textColor="@color/black"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Delivery Address Header -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Delivery Address"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:paddingBottom="16dp"
+            android:textColor="@color/black"/>
+
+        <!-- Address Form -->
+        <EditText
+            android:id="@+id/addressFullName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Full Name"
+            android:textColorHint="#000"
+            android:padding="10dp"
+            android:textColor="@color/black"
+            android:background="@drawable/roundedittext"/>
+
+        <EditText
+            android:id="@+id/addressPhoneNumber"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Phone Number"
+            android:inputType="phone"
+            android:textColorHint="#000"
+            android:padding="10dp"
+            android:textColor="@color/black"
+            android:background="@drawable/roundedittext"
+            android:layout_marginTop="10dp"/>
+
+        <EditText
+            android:id="@+id/addressStreet"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Street Address"
+            android:textColorHint="#000"
+            android:padding="10dp"
+            android:textColor="@color/black"
+            android:background="@drawable/roundedittext"
+            android:layout_marginTop="10dp"/>
+
+        <EditText
+            android:id="@+id/addressCity"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="City"
+            android:textColorHint="#000"
+            android:padding="10dp"
+            android:textColor="@color/black"
+            android:background="@drawable/roundedittext"
+            android:layout_marginTop="10dp"/>
+
+        <EditText
+            android:id="@+id/addressState"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="State"
+            android:textColorHint="#000"
+            android:padding="10dp"
+            android:textColor="@color/black"
+            android:background="@drawable/roundedittext"
+            android:layout_marginTop="10dp"/>
+
+        <EditText
+            android:id="@+id/addressPostalCode"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Pin Code"
+            android:textColorHint="#000"
+            android:padding="10dp"
+            android:textColor="@color/black"
+            android:background="@drawable/roundedittext"
+            android:layout_marginTop="10dp"/>
+
+        <EditText
+            android:id="@+id/addressCountry"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Country"
+            android:textColorHint="#000"
+            android:padding="10dp"
+            android:textColor="@color/black"
+            android:background="@drawable/roundedittext"
+            android:layout_marginTop="10dp"/>
+
+        <!-- Payment Method Header -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Select Payment Method"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:paddingTop="20dp"
+            android:paddingBottom="10dp"
+            android:textColor="@color/black"/>
+
+        <!-- Payment Method Options -->
+        <RadioGroup
+            android:id="@+id/paymentMethodGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <RadioButton
+                android:id="@+id/paymentCOD"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Cash on Delivery (COD)"
+                android:checked="true"
+                android:textSize="16sp"/>
+
+            <RadioButton
+                android:id="@+id/paymentOnline"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Online Payment"
+                android:textSize="16sp"/>
+        </RadioGroup>
+
+        <!-- Confirm Order Button -->
+        <Button
+            android:id="@+id/btnConfirmOrder"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Confirm Order"
+            android:textSize="18sp"
+            android:backgroundTint="#000"
+            android:textColor="@android:color/white"
+            android:layout_marginTop="20dp"
+            android:padding="10dp"/>
+
+    </LinearLayout>
+</ScrollView>

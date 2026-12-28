@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+    android:background="#FBFBF6"
+    >
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="80dp"
+        android:id="@+id/r2">
+        <TextView
+            android:id="@+id/t1"
+            android:layout_width="match_parent"
+            android:layout_height="80dp"
+            android:background="#07500A"
+            android:textSize="30dp"
+            android:layout_alignParentTop="true"
+            android:layout_centerHorizontal="true"/>
+
+
+        <ImageView
+            android:id="@+id/i1"
+            android:layout_width="41dp"
+            android:layout_height="39dp"
+            android:layout_marginStart="24dp"
+            android:layout_marginTop="16dp"
+            app:srcCompat="@drawable/whiteregistration"
+            android:layout_alignParentStart="true" />
+
+        <TextView
+            android:id="@+id/t2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="0dp"
+            android:layout_marginTop="16dp"
+            android:text="Registration Form"
+            android:textSize="30dp"
+            android:textColor="#ffff"
+            android:layout_toEndOf="@id/i1" />
+
+    </RelativeLayout>
+
+    <EditText
+        android:id="@+id/e1"
+        android:layout_width="359dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="25dp"
+        android:layout_marginTop="40dp"
+        android:background="@drawable/roundedittext"
+        android:ems="10"
+        android:hint="Enter Name"
+        android:inputType="text"
+        android:padding="8dp"
+        android:drawableStart="@drawable/name"
+        android:drawablePadding="5sp"
+        android:layout_below="@id/r2"
+        android:layout_alignParentStart="true" />
+
+    <EditText
+        android:id="@+id/e2"
+        android:layout_width="353dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="25dp"
+        android:layout_marginTop="30dp"
+        android:background="@drawable/roundedittext"
+        android:ems="10"
+        android:hint="Phone"
+        android:inputType="phone"
+        android:padding="10dp"
+        android:drawableStart="@drawable/phone"
+        android:drawablePadding="5sp"
+        android:layout_below="@id/e1"
+        android:layout_alignParentStart="true" />
+
+    <Spinner
+        android:id="@+id/district_spinner"
+        android:layout_width="358dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="25dp"
+        android:layout_marginTop="30dp"
+        android:background="@drawable/roundedittext"
+        android:padding="10dp"
+        android:layout_below="@id/e2"
+        android:layout_alignParentStart="true"
+        android:drawablePadding="5sp"/>
+
+    <EditText
+        android:id="@+id/e4"
+        android:layout_width="356dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="25dp"
+        android:layout_marginTop="30dp"
+        android:background="@drawable/roundedittext"
+        android:ems="10"
+        android:hint="Taluka"
+        android:inputType="textPostalAddress"
+        android:padding="10dp"
+        android:drawableStart="@drawable/address"
+        android:drawablePadding="5sp"
+        android:layout_below="@id/district_spinner"
+        android:layout_alignParentStart="true" />
+
+    <EditText
+        android:id="@+id/e5"
+        android:layout_width="359dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="25dp"
+        android:layout_marginTop="30dp"
+        android:background="@drawable/roundedittext"
+        android:ems="10"
+        android:hint="Pin Code"
+        android:inputType="number"
+        android:padding="10dp"
+        android:layout_below="@id/e4"
+        android:layout_alignParentStart="true" />
+
+    <TextView
+        android:id="@+id/t3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="30dp"
+        android:text="Already have an account?"
+        android:textColor="@color/black"
+        android:textSize="18dp"
+        android:layout_below="@id/e5"
+        android:layout_alignParentStart="true" />
+
+    <Button
+        android:id="@+id/b2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:backgroundTint="#ffff"
+        android:onClick="Hello"
+        android:text="Click Here"
+        android:textColor="#0000FF"
+        android:textColorHighlight="#060a47"
+        android:textSize="18dp"
+        android:layout_below="@id/e5"
+        android:layout_toEndOf="@id/t3"
+        android:layout_marginStart="20dp"/>
+
+    <Button
+        android:id="@+id/b1"
+        android:layout_width="140dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="40dp"
+        android:backgroundTint="#07500A"
+        android:onClick="WELCOME"
+        android:text="Register"
+        android:textSize="20dp"
+        android:layout_below="@id/t3"
+        android:layout_centerHorizontal="true" />
+
+</RelativeLayout>

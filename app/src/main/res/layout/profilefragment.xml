@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F5"
+    android:padding="0dp"
+    tools:context="fragment.ProfileFragment">
+
+    <LinearLayout
+        android:id="@+id/line1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:background="@color/green">
+
+        <!-- Large Circular User Icon -->
+        <ImageView
+            android:id="@+id/user_icon"
+            android:layout_width="150dp"
+            android:layout_height="150dp"
+            android:layout_marginTop="48dp"
+            android:src="@drawable/user"
+            android:scaleType="centerCrop"
+            android:contentDescription="User Icon"
+            android:background="@drawable/user_circle_background" />
+
+        <!-- User Information Section -->
+        <LinearLayout
+            android:id="@+id/Line2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="32dp"
+            android:background="@android:color/white"
+            android:gravity="center_horizontal"
+            android:layout_marginTop="30dp"
+            android:layout_marginBottom="24dp"
+            android:elevation="8dp">
+
+            <!-- Profile Title -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Profile Information"
+                android:textSize="26sp"
+                android:textStyle="bold"
+                android:textColor="@color/black"
+                android:gravity="center"
+                android:layout_marginBottom="32dp" />
+
+            <!-- Name -->
+            <TextView
+                style="@style/ProfileLabel"
+                android:text="Name" />
+            <EditText
+                android:id="@+id/profile_name"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter your name"
+                android:inputType="text"
+                android:background="@drawable/roundedittext"
+                android:padding="14dp"
+                android:layout_marginBottom="16dp"
+                android:textColorHint="@color/dark_hint"
+                android:textColor="@color/black"/>
+
+            <!-- Phone (Read-Only) -->
+            <TextView
+                style="@style/ProfileLabel"
+                android:text="Phone Number" />
+            <EditText
+                android:id="@+id/profile_phone"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Phone number"
+                android:inputType="phone"
+                android:enabled="false"
+                android:background="@drawable/roundedittext"
+                android:padding="14dp"
+                android:layout_marginBottom="16dp"
+                android:textColorHint="@color/dark_hint"
+                android:textColor="@color/black"/>
+
+            <!-- District -->
+            <TextView
+                style="@style/ProfileLabel"
+                android:text="District" />
+            <EditText
+                android:id="@+id/profile_district"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter district"
+                android:inputType="text"
+                android:background="@drawable/roundedittext"
+                android:padding="14dp"
+                android:layout_marginBottom="16dp"
+                android:textColorHint="@color/dark_hint"
+                android:textColor="@color/black"/>
+
+            <!-- Taluka -->
+            <TextView
+                style="@style/ProfileLabel"
+                android:text="Taluka" />
+            <EditText
+                android:id="@+id/profile_taluka"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter taluka"
+                android:inputType="text"
+                android:background="@drawable/roundedittext"
+                android:padding="14dp"
+                android:layout_marginBottom="16dp"
+                android:textColorHint="@color/dark_hint"
+                android:textColor="@color/black"/>
+
+            <!-- Pincode -->
+            <TextView
+                style="@style/ProfileLabel"
+                android:text="Pincode" />
+            <EditText
+                android:id="@+id/profile_pincode"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter pincode"
+                android:inputType="number"
+                android:background="@drawable/roundedittext"
+                android:padding="14dp"
+                android:layout_marginBottom="32dp"
+                android:textColorHint="@color/dark_hint"
+                android:textColor="@color/black"/>
+
+            <!-- Edit & Save Buttons -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center">
+
+                <Button
+                    android:id="@+id/edit_button"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:text="Edit Profile"
+                    android:textSize="16sp"
+                    android:backgroundTint="@color/blue"
+                    android:textColor="@android:color/white"
+                    android:layout_marginEnd="8dp"
+                    android:padding="12dp"/>
+
+                <Button
+                    android:id="@+id/save_button"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:text="Save"
+                    android:textSize="16sp"
+                    android:backgroundTint="@color/green"
+                    android:textColor="@android:color/white"
+                    android:visibility="gone"
+                    android:padding="12dp"/>
+            </LinearLayout>
+
+            <!-- Logout Button -->
+            <Button
+                android:id="@+id/logout_button"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Logout"
+                android:textSize="16sp"
+                android:backgroundTint="@android:color/holo_red_dark"
+                android:textColor="@android:color/white"
+                android:layout_marginTop="32dp"
+                android:padding="14dp"/>
+
+            <!-- About App Button -->
+            <Button
+                android:id="@+id/about_app_button"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="About App"
+                android:textSize="16sp"
+                android:backgroundTint="@color/blue"
+                android:textColor="@android:color/white"
+                android:layout_marginTop="16dp"
+                android:padding="14dp"/>
+
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

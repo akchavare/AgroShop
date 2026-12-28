@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@drawable/applogo"
+        android:label="Bhairavnath Shetkari Seva Kendra"
+        android:roundIcon="@drawable/applogo"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Mydesign"
+        tools:targetApi="31">
+        <activity
+            android:name=".TrackingActivity"
+            android:exported="true">
+        </activity>
+        <activity
+            android:name=".admin"
+            android:exported="true" />
+        <activity
+            android:name=".add_product"
+            android:exported="true" />
+        <activity
+            android:name=".address"
+            android:exported="true" />
+        <activity
+            android:name=".AboutAppActivity"
+            android:exported="true" />
+        <activity
+            android:name=".dashboardactivity"
+            android:exported="false" />
+        <activity
+            android:name=".splash_screen"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".MainActivity"
+            android:exported="true" />
+        <activity
+            android:name=".loginpage"
+            android:exported="false" />
+        <activity
+            android:name=".testing"
+            android:exported="false" />
+        <activity
+            android:name=".fertilizerpages"
+            android:exported="false" />
+        <activity
+            android:name=".pesticidepage"
+            android:exported="false" />
+        <activity
+            android:name=".seedspage"
+            android:exported="false" />
+        <activity
+            android:name=".machinerypage"
+            android:exported="false" />
+        <activity
+            android:name=".suppliespage"
+            android:exported="false" />
+        <activity
+            android:name=".equipmentpage"
+            android:exported="false" />
+        <activity
+            android:name=".CartActivity"
+            android:exported="false" />
+    </application>
+
+</manifest>

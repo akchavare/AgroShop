@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="#F5F5F5">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Title -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="About AgroShop"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            android:layout_gravity="center"
+            android:paddingBottom="24dp"/>
+
+        <!-- Introduction -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="AgroShop is an easy-to-use marketplace where farmers can purchase fertilizers and agricultural products. We focus on providing a seamless ordering process, real-time tracking, and secure online payments."
+            android:textSize="16sp"
+            android:textColor="@color/black"
+            android:paddingBottom="24dp"/>
+
+        <!-- FAQ Title -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Frequently Asked Questions"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            android:paddingBottom="16dp"/>
+
+        <!-- FAQ Section -->
+
+        <!-- Q1: How to place an order? -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="1. How do I place an order?"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            android:paddingBottom="8dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="→ Browse the Home page, select your desired fertilizer or product, add it to your cart, and confirm the order by providing your delivery details."
+            android:textSize="16sp"
+            android:textColor="@color/black"
+            android:paddingBottom="16dp"/>
+
+        <!-- Q2: How do I track my order? -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="2. How can I track my order status?"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            android:paddingBottom="8dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="→ Go to the 'Orders' tab. You will see real-time tracking updates (Ordered, Packed, Shipped, Delivered) with an easy-to-read timeline."
+            android:textSize="16sp"
+            android:textColor="@color/black"
+            android:paddingBottom="16dp"/>
+
+        <!-- Q3: What payment options are available? -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="3. What payment methods are supported?"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            android:paddingBottom="8dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="→ We currently support secure online payments through Google Pay (UPI)."
+            android:textSize="16sp"
+            android:textColor="@color/black"
+            android:paddingBottom="16dp"/>
+
+        <!-- Q4: How can I edit my profile information? -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="4. How do I update my profile information?"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            android:paddingBottom="8dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="→ Visit the Profile section, click on 'Edit Profile,' make changes, and press 'Save' to update your details."
+            android:textSize="16sp"
+            android:textColor="@color/black"
+            android:paddingBottom="16dp"/>
+
+        <!-- Q5: How do I cancel an order? -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="5. Can I cancel an order after placing it?"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            android:paddingBottom="8dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="→ Yes! You can cancel your order from the 'Orders' section before it's shipped by clicking the 'Cancel Order' button."
+            android:textSize="16sp"
+            android:textColor="@color/black"
+            android:paddingBottom="16dp"/>
+
+        <!-- Q6: Is my personal information safe? -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="6. Is my personal information secure?"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            android:paddingBottom="8dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="→ Absolutely! Your personal data is securely stored and only used to process orders and improve your shopping experience."
+            android:textSize="16sp"
+            android:textColor="@color/black"
+            android:paddingBottom="16dp"/>
+
+        <!-- Q7: How is the delivery date calculated? -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="7. How is the estimated delivery date calculated?"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            android:paddingBottom="8dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="→ Your delivery date is estimated between 4-6 days from the order date and is shown in the 'Orders' section."
+            android:textSize="16sp"
+            android:textColor="@color/black"
+            android:paddingBottom="16dp"/>
+
+        <!-- Q8: What should I do if I face issues? -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="8. What if I face issues while using the app?"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            android:paddingBottom="8dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="→ You can reach out to our support team via the 'Contact Us' option on the Profile page."
+            android:textSize="16sp"
+            android:textColor="@color/black"
+            android:paddingBottom="16dp"/>
+
+    </LinearLayout>
+</ScrollView>
